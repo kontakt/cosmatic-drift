@@ -1,5 +1,4 @@
 using Content.Shared._CD.Snowball.Components;
-using Content.Shared.Stunnable;
 using Content.Shared.Throwing;
 using JetBrains.Annotations;
 
@@ -8,8 +7,6 @@ namespace Content.Shared._CD.Snowball;
 [UsedImplicitly]
 public abstract class SharedSnowballSystem : EntitySystem
 {
-    [Dependency] private SharedStunSystem _stunSystem = default!;
-
     public override void Initialize()
     {
         base.Initialize();
