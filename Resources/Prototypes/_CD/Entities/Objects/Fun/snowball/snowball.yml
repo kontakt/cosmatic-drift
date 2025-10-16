@@ -17,8 +17,6 @@
   - type: ThrowingAngle
     angularvelocity: true
   - type: LandAtCursor
-  - type: IgniteOnCollide
-    fireStacks: -2
   - type: Fixtures
     fixtures:
       fix1:
