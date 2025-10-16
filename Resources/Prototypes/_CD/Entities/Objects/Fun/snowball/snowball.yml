@@ -1,0 +1,44 @@
+# CD: Snowball entry
+- type: entity
+  parent: BaseItem
+  id: Snowball
+  name: Snowball
+  description: Cold and damp. Perfect to smack somebody with!
+  components:
+  - type: Sprite
+    sprite: _CD/Objects/Fun/snowball.rsi
+    state: snowball
+  - type: Item
+    size: 5
+    sprite: _CD/Objects/Fun/snowball.rsi
+  - type: StaminaDamageOnCollide
+    damage: 15
+  - type: Snowball
+  - type: ThrowingAngle
+    angularvelocity: true
+  - type: LandAtCursor
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape: !type:PhysShapeCircle
+          radius: 0.15
+        density: 5
+        mask:
+        - ItemMask
+        restitution: 0.3
+        friction: 0.2
+
+- type: entity
+  parent: Snowball
+  id: SharpSnowball
+  name: Glassed Snowball
+  description: This snowball is really gonna hurt!
+  components:
+  - type: Sprite
+    sprite: _CD/Objects/Fun/snowball.rsi
+    state: sharpsnowball
+  - type: DamageOtherOnHit
+    damage:
+      types:
+        Piercing: 2
+        Slash: 5
