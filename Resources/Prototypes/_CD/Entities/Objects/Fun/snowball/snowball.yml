@@ -40,5 +40,5 @@
   - type: DamageOtherOnHit
     damage:
       types:
-        Piercing: 2
-        Slash: 5
+        Piercing: 1
+        Slash: 4
