@@ -12,12 +12,6 @@ public abstract class SharedSnowballSystem : EntitySystem
         base.Initialize();
 
         SubscribeLocalEvent<SnowballComponent, ThrowDoHitEvent>(OnSnowballHit);
-        SubscribeLocalEvent<SnowballComponent, LandEvent>(OnSnowballLand);
-    }
-
-    private void OnSnowballLand(Entity<SnowballComponent> entity, ref LandEvent args)
-    {
-        SmackSnowball(entity);
     }
 
     private void OnSnowballHit(Entity<SnowballComponent> entity, ref ThrowDoHitEvent args)
